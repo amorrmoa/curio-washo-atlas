@@ -2,25 +2,72 @@
   "meta": {
     "title": "奇想和書航路",
     "edition": "2026–2028",
-    "updated_at": "2026-11-29T02:21:43+00:00",
+    "updated_at": "2026-12-06T02:23:00+00:00",
     "status": "ok",
     "weeks_processed": 1,
-    "found_last_run": 1,
-    "total": 5,
+    "found_last_run": 2,
+    "total": 7,
     "source": "国立国会図書館 JAPAN/MARC(M/S) 週次ファイル",
     "source_url": "https://www.ndl.go.jp/data/data_service/jnb_product",
     "data_notice": "国立国会図書館書誌データを加工して作成。書誌に基づく自動発見候補であり、内容確認済みの推薦ではありません。",
-    "archives_total": 10,
+    "archives_total": 11,
     "queries_attempted": 1,
     "queries_failed": 0,
-    "scanned_records": 3373,
-    "matched_candidates": 1,
-    "deleted_known": 0,
+    "scanned_records": 4169,
+    "matched_candidates": 2,
+    "deleted_known": 6,
     "excluded_total": 12,
     "editorial_filter": "takayama-v2.0",
     "excluded_this_run": 0
   },
   "books": [
+    {
+      "id": "ndl-035027926",
+      "ndl_id": "035027926",
+      "title": "高い表現力が身につく木版画上達のコツ50",
+      "authors": [
+        "牧野, 浩紀"
+      ],
+      "publisher": "メイツユニバーサルコンテンツ",
+      "published": "2026-11",
+      "isbn": "9784780432053",
+      "subjects": "木版画 / 技法",
+      "genres": "",
+      "series": "メイツ出版のコツがわかる本",
+      "description": "",
+      "source": "国立国会図書館 JAPAN/MARC(M/S)",
+      "source_url": "https://ndlsearch.ndl.go.jp/search?keyword=9784780432053",
+      "source_archive_date": "2026-12-04",
+      "score": 100,
+      "tags": [
+        "書物・版画・メディア考古学"
+      ],
+      "discovered_at": "2026-12-06"
+    },
+    {
+      "id": "ndl-034805983",
+      "ndl_id": "034805983",
+      "title": "文化活動を通して都市変容をもたらす新たな職能の研究 フランス・ルゼ市と横浜市黄金町の取り組みを手掛かりに : 調査研究報告書",
+      "authors": [
+        "川崎, 修良",
+        "第一生命財団"
+      ],
+      "publisher": "第一生命財団",
+      "published": "2026-06",
+      "isbn": "",
+      "subjects": "都市再開発 / 協働 (行政) / アートマネジメント",
+      "genres": "",
+      "series": "",
+      "description": "",
+      "source": "国立国会図書館 JAPAN/MARC(M/S)",
+      "source_url": "https://ndlsearch.ndl.go.jp/search?keyword=%E6%96%87%E5%8C%96%E6%B4%BB%E5%8B%95%E3%82%92%E9%80%9A%E3%81%97%E3%81%A6%E9%83%BD%E5%B8%82%E5%A4%89%E5%AE%B9%E3%82%92%E3%82%82%E3%81%9F%E3%82%89%E3%81%99%E6%96%B0%E3%81%9F%E3%81%AA%E8%81%B7%E8%83%BD%E3%81%AE%E7%A0%94%E7%A9%B6%20%E3%83%95%E3%83%A9%E3%83%B3%E3%82%B9%E3%83%BB%E3%83%AB%E3%82%BC%E5%B8%82%E3%81%A8%E6%A8%AA%E6%B5%9C%E5%B8%82%E9%BB%84%E9%87%91%E7%94%BA%E3%81%AE%E5%8F%96%E3%82%8A%E7%B5%84%E3%81%BF%E3%82%92%E6%89%8B%E6%8E%9B%E3%81%8B%E3%82%8A%E3%81%AB%20%3A%20%E8%AA%BF%E6%9F%BB%E7%A0%94%E7%A9%B6%E5%A0%B1%E5%91%8A%E6%9B%B8",
+      "source_archive_date": "2026-12-04",
+      "score": 62,
+      "tags": [
+        "マニエリスム・変身"
+      ],
+      "discovered_at": "2026-12-06"
+    },
     {
       "id": "ndl-034976435",
       "ndl_id": "034976435",
