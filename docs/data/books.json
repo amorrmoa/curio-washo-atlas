@@ -2,25 +2,48 @@
   "meta": {
     "title": "奇想和書航路",
     "edition": "2026–2028",
-    "updated_at": "2026-12-06T02:23:00+00:00",
+    "updated_at": "2026-12-13T03:00:11+00:00",
     "status": "ok",
     "weeks_processed": 1,
-    "found_last_run": 2,
-    "total": 7,
+    "found_last_run": 1,
+    "total": 8,
     "source": "国立国会図書館 JAPAN/MARC(M/S) 週次ファイル",
     "source_url": "https://www.ndl.go.jp/data/data_service/jnb_product",
     "data_notice": "国立国会図書館書誌データを加工して作成。書誌に基づく自動発見候補であり、内容確認済みの推薦ではありません。",
-    "archives_total": 11,
+    "archives_total": 12,
     "queries_attempted": 1,
     "queries_failed": 0,
-    "scanned_records": 4169,
-    "matched_candidates": 2,
-    "deleted_known": 6,
+    "scanned_records": 4805,
+    "matched_candidates": 1,
+    "deleted_known": 2,
     "excluded_total": 12,
     "editorial_filter": "takayama-v2.0",
     "excluded_this_run": 0
   },
   "books": [
+    {
+      "id": "ndl-034996495",
+      "ndl_id": "034996495",
+      "title": "江戸俳諧博物誌 芭蕉・蕪村・一茶",
+      "authors": [
+        "鈴木, 太郎"
+      ],
+      "publisher": "本阿弥書店",
+      "published": "2026-09",
+      "isbn": "9784776817796",
+      "subjects": "",
+      "genres": "",
+      "series": "",
+      "description": "",
+      "source": "国立国会図書館 JAPAN/MARC(M/S)",
+      "source_url": "https://ndlsearch.ndl.go.jp/search?keyword=9784776817796",
+      "source_archive_date": "2026-12-11",
+      "score": 62,
+      "tags": [
+        "博物誌・珍獣・怪物"
+      ],
+      "discovered_at": "2026-12-13"
+    },
     {
       "id": "ndl-035027926",
       "ndl_id": "035027926",
