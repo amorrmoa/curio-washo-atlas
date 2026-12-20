@@ -2,25 +2,48 @@
   "meta": {
     "title": "奇想和書航路",
     "edition": "2026–2028",
-    "updated_at": "2026-12-13T03:00:11+00:00",
+    "updated_at": "2026-12-20T01:55:09+00:00",
     "status": "ok",
     "weeks_processed": 1,
     "found_last_run": 1,
-    "total": 8,
+    "total": 9,
     "source": "国立国会図書館 JAPAN/MARC(M/S) 週次ファイル",
     "source_url": "https://www.ndl.go.jp/data/data_service/jnb_product",
     "data_notice": "国立国会図書館書誌データを加工して作成。書誌に基づく自動発見候補であり、内容確認済みの推薦ではありません。",
-    "archives_total": 12,
+    "archives_total": 13,
     "queries_attempted": 1,
     "queries_failed": 0,
-    "scanned_records": 4805,
+    "scanned_records": 4653,
     "matched_candidates": 1,
-    "deleted_known": 2,
+    "deleted_known": 3,
     "excluded_total": 12,
     "editorial_filter": "takayama-v2.0",
     "excluded_this_run": 0
   },
   "books": [
+    {
+      "id": "ndl-035030495",
+      "ndl_id": "035030495",
+      "title": "覚える力と思い出す力が同時に手に入る東大記憶術",
+      "authors": [
+        "西岡, 壱誠"
+      ],
+      "publisher": "青春出版社",
+      "published": "2026-12",
+      "isbn": "9784413234450",
+      "subjects": "記憶術",
+      "genres": "",
+      "series": "",
+      "description": "",
+      "source": "国立国会図書館 JAPAN/MARC(M/S)",
+      "source_url": "https://ndlsearch.ndl.go.jp/search?keyword=9784413234450",
+      "source_archive_date": "2026-12-18",
+      "score": 87,
+      "tags": [
+        "記憶術・百科・結合術"
+      ],
+      "discovered_at": "2026-12-20"
+    },
     {
       "id": "ndl-034996495",
       "ndl_id": "034996495",
